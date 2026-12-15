@@ -1,6 +1,6 @@
 
 <p align="center">
-  <sub>software engineer · boston, ma</sub>
+  <sub>software engineer · new york, ny</sub>
 </p>
 
 <h1 align="center">Jude Hosmer</h1>
