@@ -82,9 +82,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/judebu/judebu/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/judebu/judebu/output/snake.svg"/>
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/judebu/judebu/output/snake.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/judebu/judebu/output/snake-red-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/judebu/judebu/output/snake-red.svg"/>
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/judebu/judebu/output/snake-red.svg" width="100%"/>
   </picture>
 </p>
 
