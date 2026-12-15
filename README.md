@@ -6,7 +6,7 @@
 <h1 align="center">Jude Hosmer</h1>
 
 <p align="center">
-  Computer Science & Economics at <b>Boston University</b> · AI Fellow · Full Stack Developer
+  Computer Science & Economics at <b>Boston University</b> · AI Fellow · Software Engineer & Full Stack Developer
 </p>
 
 <p align="center">
@@ -26,8 +26,8 @@
 ### about
 
 - Senior studying Computer Science and Economics at Boston University
-- Interested in full stack development, artificial intelligence, and system design
-- Experience building web applications, data pipelines, and AI powered tools
+- Interested in software engineering, full stack/backend development, artificial intelligence, and system design
+- Experience building full stack applications, REST APIs, automated data pipelines, and machine learning systems
 - Open to software engineering internships and new grad roles
 
 <br>
