@@ -1,24 +1,97 @@
 
+<p align="center">
+  <sub>software engineer · boston, ma</sub>
+</p>
+
+<h1 align="center">Jude Hosmer</h1>
+
+<p align="center">
+  Computer Science & Economics at <b>Boston University</b> · AI Fellow · Full Stack Developer
+</p>
+
+<p align="center">
+  <a href="https://judehosmer.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/judehosmer">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:judeh@bu.edu">
+    <img src="https://img.shields.io/badge/EMAIL-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<br>
+
+### about
+
+- Senior studying Computer Science and Economics at Boston University
+- Interested in full stack development, artificial intelligence, and system design
+- Experience building web applications, data pipelines, and AI powered tools
+- Open to software engineering internships and new grad roles
+
+<br>
+
+### experience
+
+| company | role | when |
+| :--- | :--- | :--- |
+| **Corrie Energy** | Software & Investments Intern | Jan 2026 – Apr 2026 |
+| **OpenAI / HandshakeAI** | AI Fellow | Oct 2025 – Sep 2026 |
+| **Fairmount Innovation Lab** | Software Engineering Intern | May 2024 – Sep 2024 |
+
+<br>
+
 ### featured work
 
 <table>
   <tr>
     <td colspan="2">
-      <b><a href="YOUR_CHESS_PROJECT_LINK">Chess Engine</a></b><br>
+      <b><a href="http://botfish.vercel.app/">Chess Engine</a></b><br>
       <sub>Java · Reinforcement Learning · Logistic Regression · Parallel Computing</sub><br>
-      Chess engine built in Java using reinforcement learning and logistic regression to evaluate board positions. Implements minimax, alpha-beta pruning, iterative deepening, and transposition tables, with parallel self-play training using gradient descent and epsilon-greedy exploration.
+      Chess engine built in Java using reinforcement learning and logistic regression to evaluate board positions. Implements minimax with alpha-beta pruning, iterative deepening, and transposition tables for efficient move selection, with parallel self-play training using gradient descent and epsilon-greedy exploration.
     </td>
   </tr>
   <tr>
     <td width="50%">
       <b><a href="https://atlasappai.vercel.app/">Atlas</a></b><br>
-      <sub>Next.js · Python · MapLibre · AWS Bedrock</sub><br>
-      AI powered data center site selection platform built at an MIT hackathon, combining interactive 3D mapping, geospatial analysis, and Claude.
+      <sub>Next.js · TypeScript · Python · MapLibre · AWS Bedrock</sub><br>
+      AI powered data center site selection platform built at an MIT hackathon, combining interactive 3D mapping, geospatial analysis, and Claude to evaluate potential data center locations across Massachusetts.
     </td>
     <td width="50%">
       <b><a href="https://officialmatchiq.vercel.app/">MatchIQ</a></b><br>
       <sub>Next.js · TypeScript · FastAPI · PostgreSQL</sub><br>
-      Full stack sports prediction platform using Elo ratings, expected goals, Poisson models, and Monte Carlo simulations.
+      Full stack sports prediction platform combining Elo ratings, expected goals, Poisson models, and Monte Carlo simulations to predict match outcomes.
     </td>
   </tr>
 </table>
+
+<br>
+
+### stack
+
+<img src="https://skillicons.dev/icons?i=python,java,c,go,js,ts&theme=dark" alt="Programming languages"/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind&theme=dark" alt="Frameworks"/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,prisma&theme=dark" alt="Databases"/>
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,jest&theme=dark" alt="Tools and infrastructure"/>
+
+<br>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/judebu" width="100%" alt="GitHub contributions"/>
+</p>
+
+<br>
+
+### beyond code
+
+Interested in financial markets, equity research, fintech, and entrepreneurship. Former Junior Analyst at the BU Finance and Investments Club and member of the BU Fintech Club.
+
+<br>
+
+<p align="center">
+  <sub>© 2026 Jude Hosmer · Boston, MA</sub>
+</p>
