@@ -10,15 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://judehosmer.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/judehosmer">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:judeh@bu.edu">
-    <img src="https://img.shields.io/badge/EMAIL-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://judehosmer.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/judehosmer"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0id2hpdGUiLz48ZyBmaWxsPSIjMDA3N0I1Ij48Y2lyY2xlIGN4PSI1LjUiIGN5PSI1LjUiIHI9IjIiLz48cGF0aCBkPSJNNCA5aDN2MTFINHptNiAwaDN2MS41QzE1IDcgMjEgOCAyMSAxM3Y3aC0zLjV2LTZxMC01LTQtMXY3SDEweiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn"/></a>
+  <a href="mailto:judeh@bu.edu"><img src="https://img.shields.io/badge/EMAIL-171717?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzQyODVGNCIgZD0iTTAgN2g1djE1SDB6Ii8%2BPHBhdGggZmlsbD0iIzM0QTg1MyIgZD0iTTE5IDdoNXYxNWgtNXoiLz48cGF0aCBmaWxsPSIjRUE0MzM1IiBkPSJNNSA1bDcgNSA3LTV2NmwtNyA1LTctNXoiLz48cGF0aCBmaWxsPSIjQzUyMjFGIiBkPSJNMCA3VjVRMCAxIDUgNXY2eiIvPjxwYXRoIGZpbGw9IiNGQkJDMDQiIGQ9Ik0yNCA3VjVxMC00LTUgMHY2eiIvPjwvc3ZnPg%3D%3D" alt="Email"/></a>
 </p>
 
 <br>
